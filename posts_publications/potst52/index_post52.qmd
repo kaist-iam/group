@@ -1,0 +1,41 @@
+---
+title: "GCAM-China-v8: An Integrated Global-to-Provincial Framework for Assessing China's Energy and Emission Futures"
+author: "KAIST IAM Group"
+date: "2026-12-06"
+categories: [Publication]
+fig-align: center
+image: "image_main1.jpg"
+favicon: "image_main1.jpg"
+---
+
+*A model description paper accepted for publication in Geoscientific Model Development introduces GCAM-China-v8. This open-source integrated assessment model represents China's 31 province-level regions within a global model of energy, economic, water, and land systems.*
+
+![Structure of the industrial sector in GCAM-China-v8 (Figure 1 in Xu et al., 2026).](image_main1.jpg){fig-align="center"}
+
+China's provinces differ widely in resources and industrial structure, and many of the decisions that shape the country's emissions are made at the provincial level. Yet provinces still trade energy and goods through national and global markets, so provincial policy has to be analyzed alongside what happens nationally and abroad. A new paper accepted in Geoscientific Model Development (GMD) describes a modeling framework built to capture both levels at once.
+
+Researchers from Peking University, Tsinghua University, the University of Maryland's Center for Global Sustainability, Pacific Northwest National Laboratory, KAIST, and other institutions developed GCAM-China-v8. Building on the Global Change Analysis Model (GCAM), it divides China into 31 province-level regions and represents the rest of the world as 31 regions. Provincial energy and water demand and supply respond to socioeconomic trends, technology, and policy while staying consistent with national and international conditions.
+
+The paper documents the model's structure, input data, and updates to its sectoral and temporal detail. Coal power plants are tracked by construction year so that retirements can be staggered, wind and solar resources are estimated from 10-kilometer grid data, and household energy demand is split into 20 consumer groups by income decile and urban or rural residence. The authors demonstrate the model with illustrative scenarios that make contrasting assumptions about socioeconomic development and the pace of the energy transition. The model code, input files, and scenario outputs are publicly archived, so other researchers can run the model and build on it.
+
+“Climate policy is becoming increasingly local, while energy markets remain deeply interconnected globally,” said Prof. Haewon McJeon of KAIST Graduate School of Green Growth and Sustainability. “Open-source models like GCAM-China help bridge this gap, providing a scientific foundation for climate action from the provincial to the global level.”
+
+As more climate targets are set and carried out by provincial governments, GCAM-China-v8 gives researchers and policymakers a transparent tool for examining how provincial choices add up to national and global outcomes.
+
+\[paper link\]: <https://doi.org/10.5194/egusphere-2026-1919>
+
+한국어 요약
+
+GCAM-China-v8: 중국의 에너지·배출 경로를 전 지구에서 성(省) 단위까지 분석하는 통합평가모형
+
+중국은 지역마다 자원과 산업 구조가 크게 차이나고 국가 배출량을 좌우하는 결정의 상당수가 성 단위에서 이루어진다. 그러나 각 성은 여전히 국내외 시장을 통해 에너지와 재화를 주고받기 때문에 성 단위 정책도 국가와 세계 시장의 흐름과 함께 봐야 한다. 이번 논문은 이 두 층위를 한 모형 안에서 함께 다룬 연구로, 국제 학술지 『Geoscientific Model Development』(GMD)에 게재가 확정됐다.
+
+GCAM-China-v8은 베이징대, 칭화대, 미국 메릴랜드대 글로벌지속가능성센터, 미국 퍼시픽노스웨스트국립연구소(PNNL), KAIST 등 여러 기관 연구진이 함께 개발했다. 통합평가모형 GCAM(Global Change Analysis Model)을 토대로 중국을 31개 성(직할시, 자치구 포함)으로 나누고 나머지 세계는 31개 지역으로 구분한다. 각 성의 에너지·물 수요와 공급은 사회경제적 여건과 기술, 정책에 따라 달라지지만 국가와 국제 차원의 조건과는 어긋나지 않는다.
+
+논문은 모형의 구조와 입력 데이터, 부문별·시간별 표현의 개선 사항을 정리했다. 석탄발전소는 건설 시기별로 구분해 단계적 퇴출을 반영할 수 있게 했고, 풍력과 태양광 자원은 10km 격자 자료로 추정했다. 가정 부문 에너지 수요는 소득 10분위와 도시·농촌 거주 여부에 따라 20개 소비자 집단으로 나뉜다. 연구진은 사회경제 발전과 에너지 전환 속도에 서로 다른 가정을 둔 예시 시나리오로 모형이 어떻게 쓰이는지 보여 준다. 모형 코드와 입력 파일, 시나리오 결과는 공개 저장소에 올라가 있어 다른 연구자도 모형을 직접 돌리고 발전시킬 수 있다.
+
+KAIST 녹색성장지속가능대학원 믹전해원 교수는 “기후정책은 갈수록 지역 단위에서 이행되지만 에너지 시장은 여전히 전 세계적으로 긴밀하게 얽혀 있다. GCAM-China 같은 오픈소스 모형은 이 간극을 메우는 데 도움이 되고 성 단위에서 전 지구 차원에 이르는 기후 대응을 과학적으로 뒷받침한다”고 말했다.
+
+성 정부가 직접 기후 목표를 세우고 이행하는 사례가 늘면서 GCAM-China-v8은 성 단위의 선택이 국가와 세계 차원의 결과로 어떻게 합쳐지는지 살펴보는 검증 가능한 분석 도구가 될 것으로 기대된다.
+
+\[논문 링크\]: <https://doi.org/10.5194/egusphere-2026-1919>
