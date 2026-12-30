@@ -4,13 +4,13 @@ author: "KAIST IAM Group"
 date: "2026-12-14"
 categories: [Publication]
 fig-align: center
-image: "image_main1.jpg"
-favicon: "image_main1.jpg"
+image: "image_main7.png"
+favicon: "image_main7.png"
 ---
 
 *A new model development paper published in Geoscientific Model Development introduces GCAM-China-v8. This open-source integrated assessment model represents China's 31 province-level regions within a global model of energy, economic, water, and land systems.*
 
-![Structure of the industrial sector in GCAM-China-v8 (Figure 1 in Xu et al., 2026).](image_main1.jpg){fig-align="center"}
+![Map of GCAM-China-v8 (Figure 7 in Xu et al., 2026).](image_main7.png){fig-align="center"}
 
 China's provinces differ widely in resources and industrial structure, and many of the decisions that shape the country's emissions are made at the provincial level. Yet provinces still trade energy and goods through national and global markets, so provincial policy has to be analyzed alongside what happens nationally and abroad. A new paper accepted in Geoscientific Model Development (GMD) describes a modeling framework built to capture both levels at once.
 
