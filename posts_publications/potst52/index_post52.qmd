@@ -12,7 +12,7 @@ favicon: "image_main7.png"
 
 ![Map of GCAM-China-v8 (Figure 7 in Xu et al., 2026).](image_main7.png){fig-align="center"}
 
-China's provinces differ widely in resources and industrial structure, and many of the decisions that shape the country's emissions are made at the provincial level. Yet provinces still trade energy and goods through national and global markets, so provincial policy has to be analyzed alongside what happens nationally and abroad. A new paper accepted in Geoscientific Model Development (GMD) describes a modeling framework built to capture both levels at once.
+China's provinces differ widely in resources and industrial structure, and many of the decisions that shape the country's emissions are made at the provincial level. Yet provinces still trade energy and goods through national and global markets, so provincial policy has to be analyzed alongside what happens nationally and abroad. A new paper published in Geoscientific Model Development (GMD) describes a modeling framework built to capture both levels at once.
 
 Researchers from Peking University, Tsinghua University, the University of Maryland, Pacific Northwest National Laboratory, and KAIST have developed GCAM-China-v8. Building on the Global Change Analysis Model (GCAM), it divides China into 31 province-level regions and represents the rest of the world as 31 regions. Provincial energy and water demand and supply respond to socioeconomic trends, technology, and policy while staying consistent with national and international conditions.
 
